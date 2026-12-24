@@ -2,29 +2,28 @@
 
 # Hi, I’m Ajeet Gaur 👋
 
-I'm a creative developer building responsive, interactive web experiences at the intersection of design and frontend engineering. I focus on purposeful motion, accessibility, visual precision and maintainable code.
+I build responsive, interactive web experiences at the intersection of design and frontend engineering. My focus: purposeful motion, visual precision, accessibility, and maintainable code.
 
 **B.Tech Computer Science & Engineering · THDC IHET · 2024–2028**
 
-[Portfolio ↗](https://ajeetgaurdev.vercel.app/) · [LinkedIn ↗](https://www.linkedin.com/in/ajeet-gaur-91443a1b5/)
+[**Explore my portfolio ↗**](https://ajeetgaurdev.vercel.app/) &nbsp;·&nbsp; [**Connect on LinkedIn ↗**](https://www.linkedin.com/in/ajeet-gaur-91443a1b5/)
 
-## 01 / Featured work
+## 01 / Currently building
 
-| Project | My work |
-| --- | --- |
-| [Creative Portfolio ↗](https://ajeetgaurdev.vercel.app/) | Scroll-driven cinematic storytelling, Canvas, WebGL, motion and responsive design. |
-| [AJR Smart Technology ↗](https://ajrsmart.com/) | B2B commerce frontend, product discovery and responsive catalog interfaces. |
-| [ConnectE ↗](https://connecte.in/) | Frontend contributions to a customer engagement and WhatsApp messaging workspace, under senior mentorship. |
-| [Uttarakhabri ↗](https://uttarakhabri.com/) | Bilingual editorial and publishing interfaces for regional news. |
-| **Focus Horizon** | In-development AI-powered learning planner and study workspace. |
+![Focus Horizon — AI-powered learning planner and study workspace, in development](./assets/focus-horizon.svg)
 
-## 02 / Technical stack
+## 02 / Selected work
 
-| Frontend | Visual engineering | Workflow |
-| --- | --- | --- |
-| React · Next.js · TypeScript | Canvas · WebGL · Tailwind CSS | Git · Figma |
+| Interactive web | Product engineering |
+| :---: | :---: |
+| [![Creative Portfolio — scroll-driven storytelling, Canvas, WebGL](./assets/project-creative.svg)](https://ajeetgaurdev.vercel.app/)<br/>[**Creative Portfolio ↗**](https://ajeetgaurdev.vercel.app/) | [![AJR Smart Technology — B2B product discovery and commerce interface](./assets/project-ajr.svg)](https://ajrsmart.com/)<br/>[**AJR Smart Technology ↗**](https://ajrsmart.com/) |
+| [![ConnectE — responsive communication interfaces under senior mentorship](./assets/project-connecte.svg)](https://connecte.in/)<br/>[**ConnectE ↗**](https://connecte.in/) | [![Uttarakhabri — English and Hindi editorial and publishing experiences](./assets/project-uttarakhabri.svg)](https://uttarakhabri.com/)<br/>[**Uttarakhabri ↗**](https://uttarakhabri.com/) |
 
-## 03 / How I work
+## 03 / Technical stack
+
+![React, Next.js, TypeScript, Tailwind CSS, Canvas, WebGL, Git, Figma](./assets/toolkit.svg)
+
+## 04 / How I work
 
 ![Animated engineering workflow — Design, Build, Debug, Verify](./assets/workflow.svg)
 
